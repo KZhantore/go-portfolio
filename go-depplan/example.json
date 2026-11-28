@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"name": "package", "needs": ["test", "lint"]},
+    {"name": "test", "needs": ["compile"]},
+    {"name": "lint"},
+    {"name": "compile"}
+  ]
+}
